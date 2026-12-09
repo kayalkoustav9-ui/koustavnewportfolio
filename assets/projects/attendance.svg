@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration: voice + face attendance app">
+<rect width="800" height="600" fill="#EDF2EA"/>
+<circle cx="700" cy="90" r="160" fill="#9BE29B" opacity=".35"/>
+<rect x="70" y="50" width="660" height="460" rx="18" fill="#fff" stroke="#0F5132" stroke-opacity=".2"/>
+<rect x="70" y="50" width="660" height="44" rx="18" fill="#0F5132"/><rect x="70" y="76" width="660" height="18" fill="#0F5132"/>
+<circle cx="96" cy="72" r="6" fill="#9BE29B"/><circle cx="118" cy="72" r="6" fill="#9BE29B" opacity=".6"/><circle cx="140" cy="72" r="6" fill="#9BE29B" opacity=".3"/>
+<text x="400" y="78" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Voice + Face Attendance</text>
+<rect x="100" y="124" width="340" height="290" rx="14" fill="#1F2933"/>
+<circle cx="270" cy="235" r="48" fill="#6B7780"/><path d="M170 414 q100-120 200 0z" fill="#6B7780"/>
+<rect x="212" y="176" width="116" height="124" rx="10" fill="none" stroke="#9BE29B" stroke-width="4"/>
+<text x="270" y="160" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#9BE29B" text-anchor="middle">Face matched</text>
+<rect x="100" y="430" width="160" height="40" rx="20" fill="#0F5132"/><text x="180" y="456" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">Start class</text>
+<rect x="280" y="430" width="160" height="40" rx="20" fill="none" stroke="#0F5132" stroke-width="2"/><text x="360" y="456" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#0F5132" text-anchor="middle">End class</text>
+<rect x="470" y="124" width="230" height="346" rx="14" fill="#F7F8F5"/>
+<text x="490" y="158" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#5F6A72" text-anchor="start">Checks</text>
+<rect x="490" y="190" width="190" height="46" rx="12" fill="#fff"/><circle cx="516" cy="213" r="11" fill="#9BE29B"/><path d="M510 213 l5 5 9-10" stroke="#0A3B24" stroke-width="3" fill="none" stroke-linecap="round"/><text x="540" y="219" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="start">Face</text><rect x="490" y="252" width="190" height="46" rx="12" fill="#fff"/><circle cx="516" cy="275" r="11" fill="#9BE29B"/><path d="M510 275 l5 5 9-10" stroke="#0A3B24" stroke-width="3" fill="none" stroke-linecap="round"/><text x="540" y="281" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="start">Blink liveness</text><rect x="490" y="314" width="190" height="46" rx="12" fill="#fff"/><circle cx="516" cy="337" r="11" fill="#9BE29B"/><path d="M510 337 l5 5 9-10" stroke="#0A3B24" stroke-width="3" fill="none" stroke-linecap="round"/><text x="540" y="343" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#1F2933" text-anchor="start">Voice</text><rect x="490" y="384" width="190" height="64" rx="12" fill="#0F5132"/><text x="585" y="411" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#9BE29B" text-anchor="middle">Attendance</text><text x="585" y="433" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">marked</text>
+<text x="400" y="575" text-anchor="middle" font-family="Manrope,'Segoe UI',Arial,sans-serif" font-size="15" fill="#0F5132" opacity=".8">Illustration: voice + face attendance app</text>
+</svg>
